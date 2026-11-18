@@ -6,7 +6,7 @@
     "students.csv": "c70787bb4149cc293a6b7477b1d7c40790c10351",
     ".system/roster.csv": "a20dfaabde67b12cceed1a19b5d108176dfe9836",
     "grading_sheets": "e9903759ee437871de53b44c791ff0f9e6b2118e",
-    "course/course.yml": "5aca47caa24e429a06122db038690309e417b74f",
+    "course/course.yml": "200682c8f1d5e7327f7124ff482bc7aab376c091",
     ".system/assignments.lock.yml": "8e41a5370cff77920d018eb7aabb540da2b37a13"
   },
   "horizon": {
@@ -419,7 +419,7 @@
       "problems": 10,
       "missing": "No instructor is declared in semester.yml yet.",
       "suggestions": 0,
-      "coming_up": 1
+      "coming_up": 2
     },
     "todo": [],
     "archive_date": "2027-01-12",
@@ -635,6 +635,45 @@
         "entry": "assignment-8"
       },
       "bites": "now"
+    },
+    {
+      "id": "schedule:lab-01:DIVERGED_COURSE:bc7a4edf",
+      "scope": "semester",
+      "stage": "K4",
+      "kind": "DIVERGED_COURSE",
+      "label": "Course copy changed",
+      "release": "lab-01",
+      "aside": true,
+      "text": "lab-01 has changed in the course since it was released: 1 file added.",
+      "stops": "Students still have the version released; release it again to give them the change.",
+      "fix": {
+        "repo": "hertie-dsl-demo-f2026/semester-config",
+        "path": "schedule.yml",
+        "line": null,
+        "screen": "release",
+        "entry": "lab-01"
+      },
+      "diverged": [
+        {
+          "source": {
+            "repo": "course-materials-f2026",
+            "path": "labs/01_deep-learning-in-public-policy",
+            "branch": "main"
+          },
+          "dest": {
+            "repo": "materials",
+            "path": "labs/01_deep-learning-in-public-policy",
+            "branch": "main"
+          },
+          "added": [
+            "remove-me.md"
+          ],
+          "changed": [],
+          "deleted": [],
+          "removed": []
+        }
+      ],
+      "bites": "later"
     },
     {
       "id": "schedule:lab-01:DIVERGED_RELEASED:1ab795a1",
